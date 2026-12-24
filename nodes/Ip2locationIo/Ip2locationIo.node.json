@@ -1,0 +1,19 @@
+{
+	"node": "@ip2location/n8n-nodes-ip2location.ip2locationIo",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility"],
+	"alias": ["IP2Location", "IP2WHOIS", "geolocation", "WHOIS", "proxy", "VPN"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/ip2location/n8n-nodes-ip2location#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/ip2location/n8n-nodes-ip2location#readme"
+			}
+		]
+	}
+}
